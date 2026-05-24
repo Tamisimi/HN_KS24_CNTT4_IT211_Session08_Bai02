@@ -1,4 +1,4 @@
-package com.inventory.bth01;
+package org.example.session08;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;
